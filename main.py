@@ -14,6 +14,7 @@ assert "five alarms" in LINE  # the specific setup
 assert "formed a union" in LINE  # the absurd turn
 assert LINE.endswith("negotiated a later start.")  # deadpan punchline
 assert LINE.count("alarms") == 1 and LINE.count("union") == 1
+assert LINE.index("five alarms") < LINE.index("formed a union")  # setup before turn
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
